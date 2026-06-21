@@ -1,0 +1,4 @@
+# opencode skill state (auto-generated, do not commit)
+.opencode/skills/mota-mod-dev/state/*.json
+.opencode/skills/mota-mod-dev/state/*.md
+.opencode/node_modules/
